@@ -1,0 +1,532 @@
+
+/* 기본 설정 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Malgun Gothic", sans-serif;
+    background: #101c24;
+    color: #e8e2d6;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* 상단 제목 */
+header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: linear-gradient(
+        180deg,
+        #243e49,
+        #101c24
+    );
+    border-bottom: 1px solid #344d58;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    letter-spacing: 4px;
+    color: #f0e8d8;
+}
+
+header h2 {
+    font-size: 26px;
+    color: #9bcbd5;
+    margin-top: 10px;
+}
+
+header p {
+    color: #9baeb7;
+    margin-top: 8px;
+}
+
+/* 메인 영역 */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* 수집 진행률 */
+.progress-section {
+    background: #1b2d36;
+    border: 1px solid #344d58;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.progress-section h2 {
+    font-size: 18px;
+    color: #a7cbd4;
+}
+
+#progress-text {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #344650;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #568d9d,
+        #a4dce8
+    );
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+/* 검색 및 필터 */
+.controls {
+    background: #1b2d36;
+    border: 1px solid #344d58;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+#search {
+    width: 100%;
+    padding: 14px;
+    background: #101c24;
+    color: #e8e2d6;
+    border: 1px solid #405762;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+#search:focus {
+    border-color: #9bcbd5;
+}
+
+#search::placeholder {
+    color: #839aa5;
+}
+
+/* 탭 버튼 */
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #405762;
+    border-radius: 8px;
+    background: #243943;
+    color: #bdcdd4;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tabs button:hover {
+    background: #365460;
+}
+
+.tabs button.active {
+    background: #6599aa;
+    color: #101c24;
+    border-color: #9bcbd5;
+    font-weight: bold;
+}
+
+/* 체크박스 */
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #8fc4d1;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.controls label {
+    color: #b5c7ce;
+    cursor: pointer;
+}
+
+/* 물고기 목록 */
+#fish-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* 하단 영역 */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: #718995;
+    font-size: 13px;
+    border-top: 1px solid #344d58;
+    margin-top: 40px;
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+    header {
+        padding: 40px 15px 30px;
+    }
+
+    header h1 {
+        font-size: 24px;
+        letter-spacing: 2px;
+    }
+
+    header h2 {
+        font-size: 21px;
+    }
+
+    main {
+        padding: 0 12px;
+        margin-top: 20px;
+    }
+
+    .tabs {
+        gap: 5px;
+    }
+
+    .tabs button {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+
+    .progress-section,
+    .controls {
+        padding: 16px;
+    }
+}
+
+/* 물고기 카드 */
+.fish-card {
+    background: #1b2d36;
+    border: 1px solid #344d58;
+    border-radius: 12px;
+    padding: 20px;
+    transition: border-color 0.2s;
+}
+
+.fish-card:hover {
+    border-color: #719aa8;
+}
+
+.fish-card.completed {
+    border-color: #629c87;
+    background: #192f30;
+}
+
+.completed .fish-name {
+    text-decoration: line-through;
+    color: #8fa8a3;
+}
+
+/* 물고기 이름 및 지역 */
+.fish-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.fish-number {
+    color: #83a5b3;
+    font-size: 14px;
+}
+
+.fish-name {
+    font-size: 19px;
+    color: #e8e2d6;
+}
+
+.fish-region {
+    margin-left: auto;
+    color: #9bcbd5;
+    font-size: 14px;
+    background: #263f49;
+    padding: 5px 12px;
+    border-radius: 6px;
+}
+
+/* 사진 배치 */
+.fish-images {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 16px;
+}
+
+.image-container {
+    min-width: 0;
+}
+
+.image-container img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    background: #101c24;
+    object-fit: contain;
+    cursor: zoom-in;
+}
+
+.image-container [hidden] {
+    display: none;
+}
+
+.fish-picture img,
+.fish-picture .image-placeholder {
+    aspect-ratio: 1 / 1;
+}
+
+.location-picture img,
+.location-picture .image-placeholder {
+    aspect-ratio: 16 / 9;
+}
+
+/* 사진이 없는 경우 */
+.image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #243943;
+    border: 1px dashed #405762;
+    border-radius: 8px;
+    color: #839aa5;
+    font-size: 14px;
+}
+
+.image-caption {
+    text-align: center;
+    color: #9baeb7;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* 지역별 제목 */
+.region-title {
+    color: #9bcbd5;
+    font-size: 21px;
+    margin: 20px 0 4px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #405762;
+}
+
+/* 검색 결과 없음 */
+.empty-message {
+    text-align: center;
+    color: #9baeb7;
+    padding: 40px;
+}
+
+/* 사진 확대 화면 */
+.image-modal {
+    position: fixed;
+    margin: auto;
+    max-width: 95vw;
+    max-height: 95vh;
+    padding: 15px;
+    background: #101c24;
+    color: #e8e2d6;
+    border: 1px solid #405762;
+    border-radius: 12px;
+}
+
+.image-modal::backdrop {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.image-modal img {
+    display: block;
+    max-width: 85vw;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+.modal-close {
+    display: block;
+    margin: 0 0 10px auto;
+    background: #243943;
+    color: #e8e2d6;
+    border: 1px solid #405762;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 모바일 카드 디자인 */
+@media (max-width: 600px) {
+    .fish-card {
+        padding: 12px;
+    }
+
+    .fish-header {
+        gap: 8px;
+    }
+
+    .fish-name {
+        font-size: 16px;
+    }
+
+    .fish-region {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+
+    .fish-images {
+        gap: 8px;
+    }
+
+    .image-placeholder {
+        font-size: 12px;
+    }
+
+    .image-caption {
+        font-size: 12px;
+    }
+}
+/* 특수 미끼 정보 */
+.fish-bait {
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 용암 미끼 */
+.lava-bait {
+    color: #ffb36b;
+    background: rgba(255, 140, 50, 0.1);
+    border: 1px solid #805032;
+}
+
+/* 생명혈 미끼 */
+.lifeblood-bait {
+    color: #79c6ff;
+    background: rgba(50, 150, 255, 0.1);
+    border: 1px solid #345f85;
+}
+/* 물고기 사진 크기 조정 */
+.fish-images {
+    grid-template-columns: 140px 1fr;
+    align-items: center;
+}
+
+.fish-picture img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+/* 모바일 화면 대응 */
+@media (max-width: 600px) {
+    .fish-images {
+        grid-template-columns: 90px 1fr;
+    }
+
+    .fish-picture img {
+        width: 90px;
+        height: 90px;
+    }
+}
+/* 낚시 위치 사진 크기 제한 */
+.fish-images {
+    grid-template-columns: 140px minmax(0, 480px);
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 600px) {
+    .fish-images {
+        grid-template-columns: 90px minmax(0, 1fr);
+    }
+}
+/* 복수 지역 선택 버튼 */
+.region-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.region-button {
+    background: #263f49;
+    color: #9bcbd5;
+    border: 1px solid #405762;
+    border-radius: 6px;
+    padding: 7px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.region-button:hover {
+    background: #344f5c;
+}
+
+.region-button.active {
+    background: #6599aa;
+    color: #101c24;
+    border-color: #6599aa;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .region-button {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+}
+/* 낚시 위치 안내 */
+.fishing-guide {
+    background: #1b2d36;
+    border: 1px solid #405762;
+    border-left: 4px solid #6599aa;
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+}
+
+.fishing-guide h3 {
+    color: #9bcbd5;
+    font-size: 17px;
+    margin: 0 0 10px;
+}
+
+.fishing-guide p {
+    color: #d1dce0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 4px 0;
+}
+
+@media (max-width: 600px) {
+    .fishing-guide {
+        padding: 14px;
+    }
+
+    .fishing-guide h3 {
+        font-size: 15px;
+    }
+
+    .fishing-guide p {
+        font-size: 13px;
+    }
+}
