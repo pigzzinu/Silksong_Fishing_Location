@@ -3,34 +3,27 @@
     {
         "id": 1,
         "name": "가락지느러미",
-        "region": "기둥",
-        "regions": ["팔룸 만", "쌍둥이 섬", "소금기 껍질", "기둥", "약탈꾼들의 요새"],
-        "locationImages": ["01-1", "01-2", "01-3", "01-4", "01-5"]
+        "region": "기둥"
     },
     {
         "id": 2,
         "name": "바다민달팽이",
-        "region": "팔룸 만",
-        "regions": ["팔룸 만", "쌍둥이 섬", "소금기 껍질", "기둥", "약탈꾼들의 요새"],
-        "locationImages": ["01-1", "01-2", "01-3", "01-4", "01-5"]
+        "region": "팔룸 만"
     },
     {
         "id": 3,
         "name": "새끼 스퀴브",
-        "region": "팔룸 만",
-        "regions": ["팔룸 만", "쌍둥이 섬", "소금기 껍질", "기둥", "약탈꾼들의 요새"],
-        "locationImages": ["01-1", "01-2", "01-3", "01-4", "01-5"]
+        "region": "팔룸 만"
     },
     {
         "id": 4,
         "name": "플린린",
-        "region": "낚시꾼의 뗏목"
+        "region": "소금절벽 저택"
     },
     {
         "id": 5,
         "name": "바다 딱딱이",
-        "region": "팔룸 만",
-        "locationImage": "images/locations/01-1.webp"
+        "region": "팔룸 만"
     },
     {
         "id": 6,
@@ -40,8 +33,7 @@
     {
         "id": 7,
         "name": "해삼공",
-        "region": "기둥",
-        "locationImage": "images/locations/01-4.webp"
+        "region": "기둥"
     },
     {
         "id": 8,
@@ -51,20 +43,17 @@
     {
         "id": 9,
         "name": "꼬투리 은둔벌레",
-        "region": "뾰족여울 암초",
-        "locationImage": "images/locations/08.webp"
+        "region": "뾰족여울 암초"
     },
     {
         "id": 10,
         "name": "고깔 은둔벌레",
-        "region": "뾰족여울 암초",
-        "locationImage": "images/locations/08.webp"
+        "region": "뾰족여울 암초"
     },
     {
         "id": 11,
         "name": "붉은 가면게",
-        "region": "깨물조개 만",
-        "locationImage": "images/locations/06.webp"
+        "region": "깨물조개 만"
     },
     {
         "id": 12,
@@ -76,77 +65,65 @@
         "id": 13,
         "name": "물똑구리",
         "region": "가모르가",
-        "bait": "생명혈 미끼",
-        "locationImage": "images/locations/12.webp"
+        "bait": "생명혈 미끼"
     },
     {
         "id": 14,
         "name": "플라스멜라",
         "region": "가모르가",
-        "bait": "생명혈 미끼",
-        "locationImage": "images/locations/12.webp"
+        "bait": "생명혈 미끼"
     },
     {
         "id": 15,
         "name": "빛해마",
-        "region": "익사자들의 심해 상부"
+        "region": "익사자들의 심해"
     },
     {
         "id": 16,
         "name": "벌레드라",
-        "region": "익사자들의 심해 상부",
-        "locationImage": "images/locations/15.webp"
+        "region": "익사자들의 심해"
     },
     {
         "id": 17,
         "name": "해초파리",
-        "region": "익사자들의 심해 상부",
-        "locationImage": "images/locations/15.webp"
+        "region": "익사자들의 심해"
     },
     {
         "id": 18,
         "name": "바다 젤",
-        "region": "익사자들의 심해 상부",
-        "locationImage": "images/locations/15.webp"
+        "region": "익사자들의 심해"
     },
     {
         "id": 19,
         "name": "플라스미움 젤",
-        "region": "익사자들의 심해 상부",
-        "bait": "생명혈 미끼",
-        "locationImage": "images/locations/15.webp"
+        "region": "익사자들의 심해",
+        "bait": "생명혈 미끼"
     },
     {
         "id": 20,
         "name": "플라스마모르",
-        "region": "익사자들의 심해 상부",
-        "bait": "생명혈 미끼",
-        "locationImage": "images/locations/15.webp"
+        "region": "익사자들의 심해",
+        "bait": "생명혈 미끼"
     },
     {
         "id": 21,
         "name": "거대 바다 젤",
-        "region": "익사자들의 심해 최하층"
+        "region": "익사자들의 심해 맨 밑"
     },
     {
         "id": 22,
         "name": "여인의 면사포",
-        "region": "익사자들의 심해 최하층",
-        "locationImage": "images/locations/21.webp"
+        "region": "익사자들의 심해 맨 밑"
     },
     {
         "id": 23,
         "name": "이끼뭉치",
-        "region": "뼈의 바닥",
-        "regions": ["이끼 동굴", "뼈의 바닥"],
-        "locationImages": ["23-1", "23-2"]
+        "region": "이끼 동굴"
     },
     {
         "id": 24,
         "name": "새끼 펜드라",
-        "region": "뼈의 바닥",
-        "regions": ["이끼 동굴", "뼈의 바닥"],
-        "locationImages": ["23-1", "23-2"]
+        "region": "이끼 동굴"
     },
     {
         "id": 25,
@@ -158,22 +135,19 @@
         "id": 26,
         "name": "골수충",
         "region": "골수",
-        "bait": "용암 미끼",
-        "locationImage": "images/locations/25.webp"
+        "bait": "용암 미끼"
     },
     {
         "id": 27,
         "name": "굳셈벌레",
         "region": "골수",
-        "bait": "용암 미끼",
-        "locationImage": "images/locations/25.webp"
+        "bait": "용암 미끼"
     },
     {
         "id": 28,
         "name": "광물벌레",
-        "region": "골수",
-        "bait": "용암 미끼",
-        "locationImage": "images/locations/25.webp"
+        "region": "깊은 부두",
+        "bait": "용암 미끼"
     },
     {
         "id": 29,
@@ -185,18 +159,18 @@
         "id": 30,
         "name": "새끼 용암달팽이",
         "region": "깊은 부두",
-        "bait": "용암 미끼",
-        "locationImage": "images/locations/29.webp"
+        "bait": "용암 미끼"
     },
     {
         "id": 31,
         "name": "해골 성게",
-        "region": "머나먼 들판"
+        "region": "머나먼 들판",
+        "bait": "용암 미끼"
     },
     {
         "id": 32,
         "name": "미끌벌레",
-        "region": "스위프트 마스터의 동굴"
+        "region": "질주 마스터의 동굴"
     },
     {
         "id": 33,
@@ -206,14 +180,12 @@
     {
         "id": 34,
         "name": "회색 누더기",
-        "region": "회색 황야",
-        "locationImage": "images/locations/33.webp"
+        "region": "회색 황야"
     },
     {
         "id": 35,
         "name": "스쿼브",
-        "region": "회색 황야",
-        "locationImage": "images/locations/33.webp"
+        "region": "회색 황야"
     },
     {
         "id": 36,
@@ -228,14 +200,12 @@
     {
         "id": 38,
         "name": "가지유영충",
-        "region": "갑목의 숲",
-        "locationImage": "images/locations/37.webp"
+        "region": "갑목의 숲"
     },
     {
         "id": 39,
         "name": "가오리벌레",
-        "region": "갑목의 숲",
-        "locationImage": "images/locations/37.webp"
+        "region": "갑목의 숲"
     },
     {
         "id": 40,
@@ -250,20 +220,19 @@
     {
         "id": 42,
         "name": "천사고기",
-        "region": "왕의 궁정",
-        "locationImage": "images/locations/41.webp"
+        "region": "왕의 궁정"
     },
     {
         "id": 43,
         "name": "용해벌레",
-        "region": "지하 작업장"
+        "region": "지하 작업장",
+        "bait": "용암 미끼"
     },
     {
         "id": 44,
         "name": "파편지느러미",
-        "region": "지하 작업장",
-        "bait": "용암 미끼",
-        "locationImage": "images/locations/43.webp"
+        "region": "머나먼 들판",
+        "bait": "용암 미끼"
     },
     {
         "id": 45,
@@ -278,18 +247,17 @@
     {
         "id": 47,
         "name": "므네미나이트",
-        "region": "페이 산지",
-        "locationImage": "images/locations/46.webp"
+        "region": "페이 산지"
     },
     {
         "id": 48,
         "name": "므네모노다이트",
-        "region": "Brightvein"
+        "region": "밝은광맥"
     },
     {
         "id": 49,
         "name": "종종걸음충",
-        "region": "죄인의 길"
+        "region": "갑목의 숲"
     },
     {
         "id": 50,
@@ -299,26 +267,22 @@
     {
         "id": 51,
         "name": "새끼 늪지 모기",
-        "region": "담즙의 늪",
-        "locationImage": "images/locations/50.webp"
+        "region": "담즙의 늪"
     },
     {
         "id": 52,
         "name": "늪벌레",
-        "region": "담즙의 늪",
-        "locationImage": "images/locations/50.webp"
+        "region": "담즙의 늪"
     },
     {
         "id": 53,
         "name": "진흙바퀴 유충",
-        "region": "담즙의 늪",
-        "locationImage": "images/locations/50.webp"
+        "region": "담즙의 늪 중앙"
     },
     {
         "id": 54,
         "name": "금자루",
-        "region": "담즙의 늪",
-        "locationImage": "images/locations/50.webp"
+        "region": "부패한 송수로"
     },
     {
         "id": 55,
@@ -328,8 +292,7 @@
     {
         "id": 56,
         "name": "고라그",
-        "region": "부패한 송수로",
-        "locationImage": "images/locations/55.webp"
+        "region": "부패한 송수로"
     },
     {
         "id": 57,
@@ -339,20 +302,16 @@
     {
         "id": 58,
         "name": "흰꽃날개",
-        "region": "창백한 호수",
-        "locationImage": "images/locations/57.webp"
+        "region": "창백한 호수"
     },
     {
         "id": 59,
         "name": "긴꼬리벌레",
-        "region": "창백한 호수",
-        "locationImage": "images/locations/57.webp"
+        "region": "창백한 호수"
     },
     {
-    "id": 60,
-    "name": "초록잎",
-    "region": "보존실",
-    "regions": ["보존실", "베르다니아"],
-    "locationImages": ["60-1", "60-2"]
-}
+        "id": 60,
+        "name": "초록잎",
+        "region": "보존실"
+    }
 ]
