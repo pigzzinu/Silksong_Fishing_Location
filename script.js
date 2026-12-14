@@ -220,9 +220,7 @@ const regions = getRegions(fish);
 const locationViewer = document.createElement("div");
 
 function showLocation(index) {
-    const path = fish.locationImages
-        ? `images/locations/${fish.locationImages[index]}.webp`
-        : fish.locationImage || `images/locations/${number}.webp`;
+    const path = `images/locations_webp/${encodeURIComponent(regions[index])}.webp`;
 
     const picture = createImage(
         path,
@@ -231,7 +229,6 @@ function showLocation(index) {
 
     locationViewer.replaceChildren(picture);
 }
-
 // 여러 지역에서 등장하는 물고기
 if (regions.length > 1) {
     const regionButtons = document.createElement("div");
